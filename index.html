@@ -355,7 +355,9 @@ function chooseAnswer(index) {
   feedback.style.display = "block";
 
   if (index === q.correct) {
-    image.src = "assets/jennieSmile.gif";
+    image.src = current === 2
+  ? "assets/jennieSmile.gif"
+  : "assets/dancing.gif";
     title.textContent = current === 2
       ? "JENNIE-APPROVED DELULU 💅"
       : "Correct answer! ✨";
