@@ -4,428 +4,306 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Palak's Birthday Invitation 🎀</title>
-
+<title>Palak's Birthday Invitation 💌</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
 
 :root {
-  --pink: #f5b9ce;
-  --dark-pink: #d96b96;
-  --cream: #fff9f3;
-  --purple: #d8c9f0;
-  --ink: #493744;
+  --pink: #f4c4d2;
+  --dark-pink: #c65f83;
+  --cream: #fffaf5;
+  --ink: #49343e;
+  --lavender: #e8def5;
 }
-
 * { box-sizing: border-box; }
-
 body {
   margin: 0;
   min-height: 100vh;
-  font-family: 'DM Sans', sans-serif;
+  padding: 28px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
   background:
-    radial-gradient(circle at 10% 10%, #f9dce8 0, transparent 30%),
-    radial-gradient(circle at 90% 90%, #e6dcfa 0, transparent 30%),
-    #fff5f1;
-  padding: 24px 14px;
-  overflow-x: hidden;
+    radial-gradient(circle at 10% 15%, #f9dce6 0 5%, transparent 25%),
+    radial-gradient(circle at 90% 85%, #e7dcf5 0 6%, transparent 28%),
+    #fff5f3;
 }
-
-.decor {
-  position: fixed;
-  font-size: 30px;
-  opacity: .65;
-  animation: float 4s ease-in-out infinite;
-  pointer-events: none;
-  z-index: 0;
-}
-.d1 { top: 8%; left: 5%; }
-.d2 { top: 18%; right: 6%; animation-delay: 1s; }
-.d3 { bottom: 12%; left: 8%; animation-delay: 2s; }
-.d4 { bottom: 8%; right: 9%; animation-delay: .5s; }
-
-@keyframes float {
-  0%,100% { transform: translateY(0) rotate(-8deg); }
-  50% { transform: translateY(-13px) rotate(8deg); }
-}
-
-.container {
-  position: relative;
-  z-index: 1;
+.card {
+  width: 100%;
   max-width: 650px;
-  margin: 30px auto;
-  padding: 30px 24px;
-  background: rgba(255,255,255,.83);
-  border: 2px solid white;
-  border-radius: 25px;
-  box-shadow: 0 15px 45px #b77c9825;
-}
-
-.topline {
+  padding: 34px 30px;
+  border: 2px solid #f1d8df;
+  border-radius: 28px;
+  background: rgba(255,250,245,.96);
+  box-shadow: 0 18px 55px #9d627522;
   text-align: center;
-  color: var(--dark-pink);
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-}
-
-h1, h2 {
-  font-family: 'Playfair Display', serif;
-  text-align: center;
-}
-
-h1 {
-  font-size: clamp(35px, 8vw, 55px);
-  line-height: 1.1;
-  margin: 12px 0;
-}
-
-h2 { font-size: 28px; }
-
-.subtitle {
-  text-align: center;
-  line-height: 1.7;
-  color: #846c7b;
-}
-
-.sticker {
-  text-align: center;
-  font-size: 42px;
-  margin: 10px;
-}
-
-.progress-wrap {
-  background: #f5e5ed;
-  border-radius: 20px;
-  height: 8px;
-  margin: 25px 0;
+  position: relative;
   overflow: hidden;
 }
-
-.progress {
-  height: 100%;
-  width: 0%;
-  background: linear-gradient(90deg, #e98db1, #bda0e8);
-  transition: width .4s;
+.card:before, .card:after {
+  content: "✧";
+  position: absolute;
+  color: #d99bb1;
+  font-size: 35px;
 }
-
-.question-number {
-  text-align: center;
-  color: #b17b98;
-  font-weight: 800;
-  font-size: 12px;
-  letter-spacing: 2px;
+.card:before { top: 12px; left: 18px; }
+.card:after { bottom: 12px; right: 18px; }
+.eyebrow {
+  color: var(--dark-pink);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 11px;
+  font-weight: 700;
 }
-
-.question {
-  text-align: center;
+h1, h2 {
   font-family: 'Playfair Display', serif;
-  font-size: clamp(23px, 5vw, 30px);
-  margin: 15px 0 22px;
+  font-weight: 600;
 }
-
+h1 { font-size: clamp(34px, 7vw, 54px); margin: 14px 0; }
+h2 { font-size: clamp(24px, 5vw, 32px); margin: 12px 0 20px; }
+p { line-height: 1.65; }
+.subtitle { color: #876d78; }
+.decor { font-size: 25px; margin: 12px 0; }
+button {
+  border: 0;
+  border-radius: 14px;
+  padding: 14px 20px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform .18s, box-shadow .18s;
+}
+button:hover { transform: translateY(-2px); }
+.primary {
+  color: white;
+  background: var(--dark-pink);
+  box-shadow: 0 6px 16px #c65f8340;
+}
+.secondary {
+  background: #f7e8ed;
+  color: var(--dark-pink);
+}
+#quiz, #result { display: none; }
+.progress-wrap {
+  height: 8px;
+  background: #f2e5e8;
+  border-radius: 20px;
+  margin: 20px 0 26px;
+  overflow: hidden;
+}
+#progress {
+  height: 100%;
+  width: 20%;
+  background: linear-gradient(90deg, #d77e9d, #b98cce);
+  border-radius: 20px;
+  transition: width .3s;
+}
+.question-number {
+  color: var(--dark-pink);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
 .options {
   display: grid;
-  gap: 12px;
+  gap: 11px;
+  margin-top: 24px;
 }
-
 .option {
   width: 100%;
-  padding: 15px;
-  border: 1.5px solid #f0d4e0;
-  border-radius: 15px;
-  background: #fffafd;
-  color: var(--ink);
-  font: inherit;
-  font-weight: 600;
   text-align: left;
-  cursor: pointer;
-  transition: .2s;
+  color: var(--ink);
+  background: #fff;
+  border: 1.5px solid #f0dce3;
+  padding: 15px 17px;
+  border-radius: 15px;
 }
-
 .option:hover {
-  transform: translateY(-2px);
-  background: #fff0f6;
-  border-color: #df9bb8;
+  background: #fff0f4;
+  border-color: #d98aa7;
 }
-
-button:focus-visible {
-  outline: 3px solid #b58bd8;
-  outline-offset: 3px;
+.option span {
+  color: var(--dark-pink);
+  font-weight: 700;
+  margin-right: 10px;
 }
-
-.primary {
-  display: block;
-  margin: 22px auto 0;
-  padding: 14px 28px;
-  border: none;
-  border-radius: 30px;
-  background: var(--dark-pink);
-  color: white;
-  font: inherit;
-  font-weight: 800;
-  cursor: pointer;
-  box-shadow: 0 5px 15px #d96b9630;
-}
-
-.primary:hover { background: #c95683; }
-
-.hidden { display: none !important; }
-
-.reaction {
-  display: block;
-  width: auto;
-  max-width: 210px;
-  max-height: 180px;
+#questionImage {
+  display: none;
+  width: min(190px, 60%);
+  max-height: 190px;
   object-fit: contain;
-  margin: 15px auto;
-  border-radius: 14px;
-}
-
-.portrait {
-  display: block;
-  width: 145px;
-  height: 180px;
-  object-fit: cover;
-  object-position: center 25%;
   border-radius: 18px;
-  margin: 15px auto;
-  border: 4px solid white;
-  box-shadow: 0 5px 20px #c78ca344;
+  margin: 0 auto 15px;
 }
-
-.popup {
-  position: fixed;
-  inset: 0;
-  z-index: 5;
-  background: #49374488;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
+#feedbackImage {
+  width: min(190px, 60%);
+  max-height: 190px;
+  object-fit: contain;
+  border-radius: 16px;
+  margin: 8px auto 12px;
+  display: block;
 }
-
-.popup-card {
-  background: var(--cream);
-  border: 3px solid white;
-  border-radius: 24px;
-  padding: 26px;
-  width: 100%;
-  max-width: 390px;
-  text-align: center;
-  box-shadow: 0 15px 50px #35202e40;
-  animation: pop .25s ease;
-}
-
-@keyframes pop {
-  from { transform: scale(.85); opacity: 0; }
-  to { transform: scale(1); opacity: 1; }
-}
-
-.popup-card h2 { font-size: 25px; }
-.popup-card p { line-height: 1.6; }
-
-.invite-card {
-  background: #fff8fc;
-  border: 2px dashed #e5a3c0;
-  padding: 24px;
-  border-radius: 20px;
-  text-align: center;
-  line-height: 1.8;
+#feedback {
+  display: none;
   margin-top: 22px;
+  padding: 20px;
+  border-radius: 18px;
+  background: #fff0f4;
+  border: 1px solid #f0d2dd;
 }
-
-.invite-card strong { color: var(--dark-pink); }
-
-.footer {
-  text-align: center;
-  margin-top: 25px;
-  font-size: 12px;
-  color: #a88a9c;
+#feedback h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  margin: 4px 0;
 }
-
-@media(max-width: 480px) {
-  .container { padding: 24px 17px; margin: 12px auto; }
-  .option { padding: 13px; }
+#feedback p { margin: 8px 0 16px; }
+#result .big-date {
+  font-family: 'Playfair Display', serif;
+  color: var(--dark-pink);
+  font-size: clamp(35px, 8vw, 54px);
+  margin: 15px 0;
+}
+.invite-details {
+  margin: 24px 0;
+  padding: 20px;
+  background: #fff0f4;
+  border-radius: 18px;
+  line-height: 2;
+}
+.signature {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+}
+.small { font-size: 12px; color: #967d87; }
+@media(max-width:480px) {
+  .card { padding: 30px 18px; }
 }
 </style>
 </head>
-
 <body>
+<main class="card">
 
-<div class="decor d1">🎀</div>
-<div class="decor d2">♡</div>
-<div class="decor d3">✨</div>
-<div class="decor d4">🐈</div>
+  <section id="welcome">
+    <div class="eyebrow">A little birthday surprise</div>
+    <div class="decor">🎀 ✧ 🧁 ✧ 💌</div>
+    <h1>You're invited!</h1>
+    <p class="subtitle">But first… let's see if you deserve an invitation.</p>
+    <p>Five questions. No pressure. Okay, maybe a little pressure.</p>
+    <button class="primary" onclick="startQuiz()">Take the quiz ✨</button>
+    <p class="small">A very serious test of friendship. Obviously.</p>
+  </section>
 
-<main class="container">
+  <section id="quiz">
+    <div class="eyebrow">The birthday admission test</div>
+    <div class="progress-wrap"><div id="progress"></div></div>
+    <div class="question-number" id="questionNumber"></div>
+    <img id="questionImage" src="assets/jennieSmile.gif" alt="Jennie">
+    <h2 id="questionText"></h2>
+    <div class="options" id="options"></div>
+    <div id="feedback">
+      <img id="feedbackImage" src="assets/confused.gif" alt="Reaction GIF">
+      <h3 id="feedbackTitle"></h3>
+      <p id="feedbackText"></p>
+      <button class="primary" id="feedbackButton" onclick="closeFeedback()">Try again</button>
+    </div>
+  </section>
 
-<section id="welcome">
-  <div class="topline">A very important announcement</div>
-  <div class="sticker">🎀 🧁 💌</div>
-  <h1>You're Invited!</h1>
-  <p class="subtitle">
-    But first... we need to establish whether you deserve
-    access to this exclusive birthday event.
-  </p>
-  <div class="sticker">👀</div>
-  <p class="subtitle"><strong>Five questions. Zero excuses.</strong></p>
-  <button class="primary" onclick="startQuiz()">Accept the challenge ✨</button>
-</section>
+  <section id="result">
+    <div class="eyebrow">Official invitation unlocked</div>
+    <div class="decor">🎀 💗 ✨ 💗 🎀</div>
+    <h1>You're invited!</h1>
+    <p class="subtitle">You passed the extremely scientific friendship test.</p>
+    <div class="big-date">21 December 2026</div>
+    <div class="invite-details">
+      <strong>PALAK'S BIRTHDAY CELEBRATION</strong><br>
+      🕰️ [Add party time]<br>
+      📍 [Add venue name and address]
+    </div>
+    <p>Come hungry, bring your best energy, and be ready to celebrate!</p>
+    <div class="signature">Limited edition since 2008. 💌</div>
+    <div class="decor">See you there! 🥂</div>
+  </section>
 
-<section id="quiz" class="hidden">
-  <div class="topline">The friendship verification test</div>
-  <div class="progress-wrap"><div class="progress" id="progress"></div></div>
-  <div class="question-number" id="questionNumber"></div>
-  <div class="question" id="question"></div>
-  <img id="questionImage" class="portrait hidden" alt="Jennie portrait">
-  <div class="options" id="options"></div>
-  <p class="footer">Choose wisely. The birthday girl is watching. 👁️</p>
-</section>
-
-<section id="finished" class="hidden">
-  <div class="topline">Verification successful</div>
-  <div class="sticker">🎉 💗 🥂</div>
-  <h1>YOU MADE IT!</h1>
-  <p class="subtitle">
-    Congratulations. Your friendship credentials have been approved.
-    You may now proceed to the important part.
-  </p>
-
-  <div class="invite-card">
-    <div class="sticker">🎂</div>
-    <h2>Palak's Birthday Celebration</h2>
-    <p>You're officially invited to celebrate with us!</p>
-    <p><strong>DATE</strong><br>21 December 2026</p>
-    <p><strong>TIME</strong><br>[Add party time]</p>
-    <p><strong>VENUE</strong><br>[Add venue name and address]</p>
-    <p>Come hungry, bring your gift, and prepare for chaos. 💌</p>
-  </div>
-
-  <div class="sticker">🫶🏻 🎀 🐈</div>
-  <h2>See you there!</h2>
-  <p class="subtitle">Limited edition since 2008.</p>
-</section>
-
-<div class="footer">Made with questionable levels of excitement ♡</div>
 </main>
-
-<div id="popup" class="popup hidden">
-  <div class="popup-card">
-    <div class="topline" id="popupLabel">EXCUSE ME?</div>
-    <h2 id="popupTitle"></h2>
-    <img id="popupImage" class="reaction hidden" alt="Reaction GIF">
-    <p id="popupMessage"></p>
-    <button class="primary" id="popupButton" onclick="closePopup()">Try again 💅</button>
-  </div>
-</div>
 
 <script>
 const questions = [
   {
-    q: "Who is the main character of 21 December?",
-    options: [
+    question: "Who is the main character of 21 December?",
+    answers: [
       "Aryan",
       "Palak",
       "Jennie Kim",
       "The birthday cake"
     ],
-    answer: 1,
+    correct: 1,
     wrong: {
-      0: "Aryan, please leave the main-character business to the professionals.",
-      2: "Jennie is the honorary main character. Palak is still the birthday girl.",
-      3: "The cake has a supporting role. Please try again."
-    },
-    gifs: {
-      0: "ConfusedLittleGirlGIF.gif",
-      2: "GirlEyeRollGIF.gif",
-      3: "tenor_gif1928954066300884109.gif"
+      0: ["Aryan, please leave the main-character business to the professionals.", "assets/eyeroll.gif"],
+      2: ["Jennie is the honorary main character. Palak is still the birthday girl.", "assets/confused.gif"],
+      3: ["The cake has a supporting role. Please try again.", "assets/crying.gif"]
     }
   },
   {
-    q: "What is Palak's favourite K-pop group?",
-    options: [
+    question: "What is Palak's favourite K-pop group?",
+    answers: [
       "BTS",
       "BLACKPINK",
       "BABYMONSTER",
       "Whoever releases a song that week"
     ],
-    answer: 1,
+    correct: 1,
     wrong: {
-      0: "BTS is appreciated, but you have clearly missed a few chapters.",
-      2: "Good taste, wrong answer. BLACKPINK supremacy.",
-      3: "This is not a K-pop group identification crisis. Try again."
-    },
-    gifs: {
-      0: "tenor_gif5038047501737553644.gif",
-      2: "tenor_gif4574920490809693206.gif",
-      3: "tenor_gif5562610481180872611.gif"
+      0: ["BTS is appreciated, but you have clearly missed a few chapters.", "assets/eyeroll.gif"],
+      2: ["Good taste, wrong answer. BLACKPINK supremacy.", "assets/confused.gif"],
+      3: ["This is not a K-pop group identification crisis. Try again.", "assets/crying.gif"]
     }
   },
   {
-    q: "Is Jennie Palak's future wife?",
-    options: [
+    question: "Is Jennie Palak's future wife?",
+    answers: [
       "Obviously. It's written in the stars.",
       "No, please be realistic.",
       "I refuse to support this delusion.",
       "Who is Jennie?"
     ],
-    answer: 0,
-    image: "image(5).webp",
-    correctTitle: "JENNIE-APPROVED DELULU 💅",
-    correctMessage: "You are officially invited to the delulu support committee.",
-    correctGif: "ILoveYouSmileGIF.gif",
+    correct: 0,
     wrong: {
-      1: "A girl is allowed to dream, FYI.",
-      2: "You are not a true friend if you don't support the delulu.",
-      3: "Oh, so we're uncultured now? Go educate yourself and try again."
-    },
-    gifs: {
-      1: "GirlEyeRollGIF.gif",
-      2: "tenor_gif5968898046418780478.gif",
-      3: "ConfusedLittleGirlGIF.gif"
+      1: ["A girl is allowed to dream, FYI.", "assets/jennieSmile.gif"],
+      2: ["You are not a true friend if you don't support the delulu.", "assets/eyeroll.gif"],
+      3: ["Oh, so we're uncultured now? Go educate yourself and try again.", "assets/confused.gif"]
     }
   },
   {
-    q: "How would you describe Palak's personality?",
-    options: [
+    question: "How would you describe Palak's personality?",
+    answers: [
       "A perfectly normal, predictable human.",
       "A walking collection of contradictory opinions.",
       "A mysterious European billionaire.",
       "A retired Victorian detective."
     ],
-    answer: 1,
+    correct: 1,
     wrong: {
-      0: "NORMAL? Have you met this person?",
-      2: "The European billionaire arc is still under development.",
-      3: "Victorian detective? Interesting theory. Incorrect, though."
-    },
-    gifs: {
-      0: "GirlEyeRollGIF.gif",
-      2: "ConfusedLittleGirlGIF.gif",
-      3: "tenor_gif1928954066300884109.gif"
+      0: ["NORMAL? Have you met this person?", "assets/eyeroll.gif"],
+      2: ["The European billionaire arc is still under development.", "assets/crying.gif"],
+      3: ["Victorian detective? Interesting theory. Incorrect, though.", "assets/confused.gif"]
     }
   },
   {
-    q: "What is the most important thing you must bring to Palak's birthday?",
-    options: [
+    question: "What is the most important thing you must bring to Palak's birthday?",
+    answers: [
       "A gift.",
       "Your appetite.",
       "Good vibes and functioning brain cells.",
       "Your undying loyalty to the birthday girl."
     ],
-    answer: 0,
+    correct: 0,
     wrong: {
-      1: "You came for the food and forgot the birthday girl? Suspicious behaviour.",
-      2: "Good vibes are appreciated. But where is the gift?",
-      3: "Loyalty is mandatory. A gift is still required."
-    },
-    gifs: {
-      1: "tenor_gif5038047501737553644.gif",
-      2: "GirlEyeRollGIF.gif",
-      3: "ConfusedLittleGirlGIF.gif"
+      1: ["You came for the food and forgot the birthday girl? Suspicious behaviour.", "assets/eyeroll.gif"],
+      2: ["Good vibes are appreciated. But where is the gift?", "assets/confused.gif"],
+      3: ["Loyalty is mandatory. A gift is still required.", "assets/crying.gif"]
     }
   }
 ];
@@ -433,108 +311,91 @@ const questions = [
 let current = 0;
 
 function startQuiz() {
-  document.getElementById("welcome").classList.add("hidden");
-  document.getElementById("quiz").classList.remove("hidden");
+  document.getElementById("welcome").style.display = "none";
+  document.getElementById("quiz").style.display = "block";
   showQuestion();
 }
 
 function showQuestion() {
   const q = questions[current];
-
   document.getElementById("questionNumber").textContent =
-    `QUESTION ${current + 1} OF ${questions.length}`;
-
+    `Question ${current + 1} of ${questions.length}`;
   document.getElementById("progress").style.width =
-    `${(current / questions.length) * 100}%`;
+    `${((current + 1) / questions.length) * 100}%`;
+  document.getElementById("questionText").textContent = q.question;
 
-  document.getElementById("question").textContent = q.q;
-
-  const portrait = document.getElementById("questionImage");
-
-  if (q.image) {
-    portrait.src = "assets/" + q.image;
-    portrait.classList.remove("hidden");
-  } else {
-    portrait.classList.add("hidden");
-  }
+  const image = document.getElementById("questionImage");
+  image.style.display = current === 2 ? "block" : "none";
 
   const options = document.getElementById("options");
   options.innerHTML = "";
 
-  q.options.forEach((option, index) => {
+  q.answers.forEach((answer, index) => {
     const button = document.createElement("button");
     button.className = "option";
-    button.textContent = `${String.fromCharCode(65 + index)}. ${option}`;
+    button.innerHTML = `<span>${String.fromCharCode(65 + index)}.</span> ${answer}`;
     button.onclick = () => chooseAnswer(index);
     options.appendChild(button);
   });
+
+  document.getElementById("feedback").style.display = "none";
+  options.style.display = "grid";
 }
 
 function chooseAnswer(index) {
   const q = questions[current];
+  const feedback = document.getElementById("feedback");
+  const options = document.getElementById("options");
+  const image = document.getElementById("feedbackImage");
+  const title = document.getElementById("feedbackTitle");
+  const message = document.getElementById("feedbackText");
+  const button = document.getElementById("feedbackButton");
 
-  if (index === q.answer) {
-    if (current === 2) {
-      showPopup(
-        q.correctTitle,
-        q.correctMessage,
-        q.correctGif,
-        true
-      );
-    } else {
-      current++;
-      if (current >= questions.length) {
-        showFinished();
-      } else {
-        showQuestion();
-      }
-    }
+  options.style.display = "none";
+  feedback.style.display = "block";
+
+  if (index === q.correct) {
+    image.src = "assets/jennieSmile.gif";
+    title.textContent = current === 2
+      ? "JENNIE-APPROVED DELULU 💅"
+      : "Correct answer! ✨";
+
+    message.textContent = current === 2
+      ? "You are officially invited to the delulu support committee."
+      : "Okay, you know your birthday girl. We approve.";
+
+    button.textContent = current === questions.length - 1
+      ? "Unlock my invitation 💌"
+      : "Continue ✨";
+    button.dataset.correct = "true";
   } else {
-    showPopup(
-      "BESTIE... NO. 😭",
-      q.wrong[index],
-      q.gifs[index],
-      false
-    );
+    const reaction = q.wrong[index];
+    image.src = reaction[1];
+    title.textContent = "Incorrect. Try again. 😭";
+    message.textContent = reaction[0];
+    button.textContent = "Let me redeem myself";
+    button.dataset.correct = "false";
   }
 }
 
-function showPopup(title, message, gif, correct) {
-  document.getElementById("popupTitle").textContent = title;
-  document.getElementById("popupMessage").textContent = message;
-  document.getElementById("popupLabel").textContent =
-    correct ? "CORRECT ANSWER" : "INCORRECT ANSWER";
+function closeFeedback() {
+  const button = document.getElementById("feedbackButton");
 
-  const image = document.getElementById("popupImage");
-
-  if (gif) {
-    image.src = "assets/" + gif;
-    image.classList.remove("hidden");
-  } else {
-    image.classList.add("hidden");
+  if (button.dataset.correct !== "true") {
+    document.getElementById("feedback").style.display = "none";
+    document.getElementById("options").style.display = "grid";
+    return;
   }
 
-  document.getElementById("popupButton").textContent =
-    correct ? "Continue ✨" : "Try again 💅";
+  current++;
 
-  document.getElementById("popup").classList.remove("hidden");
-}
-
-function closePopup() {
-  document.getElementById("popup").classList.add("hidden");
-
-  if (current === 2) {
-    current++;
+  if (current >= questions.length) {
+    document.getElementById("quiz").style.display = "none";
+    document.getElementById("result").style.display = "block";
+  } else {
     showQuestion();
   }
 }
-
-function showFinished() {
-  document.getElementById("quiz").classList.add("hidden");
-  document.getElementById("finished").classList.remove("hidden");
-  document.getElementById("progress").style.width = "100%";
-}
 </script>
-
 </body>
 </html>
